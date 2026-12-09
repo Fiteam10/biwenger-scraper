@@ -1,0 +1,14 @@
+# Entorno virtual y caché de Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Datos personales de tu liga (NO subir)
+*.csv
+*_saldo.json
+debug_*.html
+*.bak
+
+# Variables de entorno
+.env
